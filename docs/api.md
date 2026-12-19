@@ -1,11 +1,11 @@
 # API Reference
 
-Complete Python API specification for `kymora` v0.8.3.
+Complete Python API specification for `kymora` v0.8.4.
 
 ```python
 import kymora
 
-kymora.__version__  # "0.8.3"
+kymora.__version__  # "0.8.4"
 ```
 
 The package ships full type annotations and a `py.typed` marker for mypy and language servers.
