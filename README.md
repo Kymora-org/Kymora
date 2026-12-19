@@ -99,7 +99,7 @@ out = km.extract_features(ragged)          # (3, 33)
 signal = np.random.randn(100_000)
 windowed = km.sliding_features(signal, window=256, stride=64)
 
-stream = km.StreamingExtractor(window=256)
+stream = km.StreamingExtractor(256)
 for sample in signal[:500]:
     stream.push(float(sample))
 row = stream.compute()
