@@ -10,6 +10,28 @@ Versioning note specific to this project: the order and length of
 feature is a **major** version change; appending a new feature at the end is a
 **minor** one. See [CONTRIBUTING.md](CONTRIBUTING.md#versioning-policy).
 
+## [0.8.4] - 2026-12-20
+
+Performance improvements, repository cleanup, organization migration to `Kymora-org`,
+and refreshed documentation.
+
+### Added
+- Fused `run_minimal` fast path and optional `out=` buffer support for `extract_one`
+  to eliminate per-call allocations.
+- Fresh `0.8.3` benchmark SVG charts in `README.md` (`docs/img/benchmark_comparison.svg`,
+  `docs/img/benchmark_scaling.svg`).
+
+### Changed
+- Migrated repository, docs, and package metadata URLs to
+  `https://github.com/Kymora-org/Kymora` and moved the marketing site to
+  `https://github.com/Kymora-org/kymora-web`.
+- Streamlined repository structure (consolidated examples/notebooks under `examples/`,
+  grouped benchmark requirements under `benchmarks/requirements/`, removed internal
+  docs and obsolete scripts/dumps) and trimmed PR CI to essential checks.
+
+### Fixed
+- Fixed `StreamingExtractor` constructor example in `README.md` (`StreamingExtractor(256)`).
+
 ## [0.8.3] - 2026-11-24
 
 Zero-dependency core installation fix and release pipeline attestation update.
