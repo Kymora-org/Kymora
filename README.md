@@ -7,6 +7,7 @@
 [![Downloads](https://img.shields.io/pypi/dm/kymora)](https://pypi.org/project/kymora/)
 [![CI](https://github.com/Kymora-org/Kymora/actions/workflows/ci.yml/badge.svg)](https://github.com/Kymora-org/Kymora/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-mkdocs-blue)](https://kymora-org.github.io/Kymora/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25503128.svg)](https://doi.org/10.5281/zenodo.25503128)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Kymora borrows contiguous NumPy buffers directly via PyO3, releases the GIL, and computes curated feature catalogs in parallel with Rayon — extracting **1,000 × 500** series in **2.90 ms** (**345,399 series/s**) with zero input copies.
@@ -153,6 +154,23 @@ Cumulative PyPI downloads for `kymora` (updated daily from [pypistats.org](https
 - **Examples & notebooks:** [examples/](examples/)
 - **Roadmap:** [ROADMAP.md](ROADMAP.md)
 - **When *not* to use Kymora:** [docs/when-not-to-use.md](docs/when-not-to-use.md)
+
+## Citation
+
+If you use Kymora in your research, please cite the paper ([Zenodo record](https://zenodo.org/records/25503128) · [CITATION.cff](CITATION.cff)):
+
+```bibtex
+@misc{kumar2026kymora,
+  author       = {Kumar, Aamod},
+  title        = {Kymora: High-Throughput Batch and Anchor-Stabilized Incremental Streaming Time-Series Feature Extraction in Rust and Python},
+  year         = {2026},
+  month        = dec,
+  publisher    = {Zenodo},
+  version      = {0.8.4},
+  doi          = {10.5281/zenodo.25503128},
+  url          = {https://doi.org/10.5281/zenodo.25503128}
+}
+```
 
 ## Contributing
 

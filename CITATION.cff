@@ -9,6 +9,7 @@ authors:
     affiliation: "Independent Researcher, Uttar Pradesh, India"
 version: 0.8.4
 date-released: 2026-12-20
+doi: "10.5281/zenodo.25503128"
 license: MIT
 repository-code: "https://github.com/Kymora-org/Kymora"
 url: "https://pypi.org/project/kymora/"
@@ -18,9 +19,26 @@ keywords:
   - rust
   - pyo3
   - numpy
+  - streaming
+  - numerical-stability
 abstract: >-
   Kymora is a batch-oriented Python time-series feature extraction library
   with a Rust core: contiguous NumPy buffer ingestion (no copy of the input), GIL release across the
   parallel region, Rayon work-stealing across the series dimension, and a
   curated 33-feature low-redundancy catalog computed through fused
   single-traversal passes.
+preferred-citation:
+  type: article
+  title: "Kymora: High-Throughput Batch and Anchor-Stabilized Incremental Streaming Time-Series Feature Extraction in Rust and Python"
+  authors:
+    - family-names: Kumar
+      given-names: Aamod
+      orcid: "https://orcid.org/0009-0003-5375-7410"
+      affiliation: "Independent Researcher, Uttar Pradesh, India"
+  year: 2026
+  date-published: 2026-12-22
+  doi: "10.5281/zenodo.25503128"
+  url: "https://zenodo.org/records/25503128"
+  version: "0.8.4"
+  publisher:
+    name: Zenodo
