@@ -11,7 +11,7 @@
 
 Kymora borrows contiguous NumPy buffers directly via PyO3, releases the GIL, and computes curated feature catalogs in parallel with Rayon — extracting **1,000 × 500** series in **2.90 ms** (**345,399 series/s**) with zero input copies.
 
-[Docs](https://kymora-org.github.io/Kymora/) · [Website](https://github.com/Kymora-org/kymora-web) · [PyPI](https://pypi.org/project/kymora/) · [Install](#install) · [Quickstart](#quickstart) · [Benchmarks](#benchmarks) · [Examples](examples/) · [Changelog](CHANGELOG.md)
+[Docs](https://kymora-org.github.io/Kymora/) · [Website](https://github.com/Kymora-org/kymora-web) · [PyPI](https://pypi.org/project/kymora/) · [Install](#install) · [Quickstart](#quickstart) · [Benchmarks](#benchmarks) · [Downloads](#downloads) · [Examples](examples/) · [Changelog](CHANGELOG.md)
 
 ---
 
@@ -136,6 +136,14 @@ Migrating from TSFEL? Use `from kymora.compat import tsfel` or `kymora.domains` 
 - **Complexity:** `permutation_entropy`
 
 Full catalog across all profiles: [docs/features.md](docs/features.md) (or `kymora.feature_names(profile=...)`).
+
+---
+
+## Downloads
+
+[![PyPI Download History](docs/img/pypi_downloads.svg)](https://pypistats.org/packages/kymora)
+
+Cumulative PyPI downloads for `kymora` (updated daily from [pypistats.org](https://pypistats.org/packages/kymora); live stats also on [Pepy](https://pepy.tech/projects/kymora)).
 
 ---
 

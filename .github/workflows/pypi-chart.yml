@@ -1,0 +1,36 @@
+name: Update PyPI Download Chart
+
+on:
+  schedule:
+    - cron: "0 4 * * *" # Daily at 04:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-pypi-chart:
+    name: update PyPI download chart
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+
+      - name: Generate PyPI download history SVG
+        run: python tools/gen_pypi_chart.py
+
+      - name: Commit updated chart if changed
+        run: |
+          if git diff --quiet docs/img/pypi_downloads.svg; then
+            echo "No changes to docs/img/pypi_downloads.svg"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/img/pypi_downloads.svg
+          git commit -m "chore: update PyPI download history chart [skip ci]"
+          git push
