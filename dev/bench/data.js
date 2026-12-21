@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797759302679,
+  "lastUpdate": 1797850510487,
   "repoUrl": "https://github.com/Kymora-org/Kymora",
   "entries": {
     "Kymora Core33 1kx500 Benchmark": [
@@ -1436,6 +1436,35 @@ window.BENCHMARK_DATA = {
             "range": "0.0855",
             "unit": "ms",
             "extra": "runs=30, cv=0.021"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aamod",
+            "username": "Aamodx6",
+            "email": "119789532+Aamodx6@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "20bde1be237b03c0583f3bc82858e3157dc45f30",
+          "message": "chore(release): bump version to 0.8.4 (#58)",
+          "timestamp": "2026-12-19T19:13:19Z",
+          "url": "https://github.com/Kymora-org/Kymora/commit/20bde1be237b03c0583f3bc82858e3157dc45f30"
+        },
+        "date": 1797850509869,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "core33_1000x500",
+            "value": 5.9995,
+            "range": "0.3297",
+            "unit": "ms",
+            "extra": "runs=30, cv=0.104"
           }
         ]
       }
