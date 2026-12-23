@@ -8,6 +8,8 @@ Extract curated statistical, temporal, spectral, multichannel, and multi-view fe
 pip install kymora
 ```
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kymora-org/Kymora/blob/main/examples/notebooks/00_quickstart.ipynb)
+
 ```python
 import numpy as np
 import kymora

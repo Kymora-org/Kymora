@@ -1,5 +1,7 @@
 # Quickstart
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kymora-org/Kymora/blob/main/examples/notebooks/00_quickstart.ipynb)
+
 ## Batch Feature Extraction
 
 One row in, one feature row out. The Rust engine executes without GIL contention.

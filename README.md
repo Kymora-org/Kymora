@@ -5,6 +5,7 @@
 [![PyPI](https://img.shields.io/pypi/v/kymora.svg?color=blue)](https://pypi.org/project/kymora/)
 [![Python](https://img.shields.io/pypi/pyversions/kymora.svg)](https://pypi.org/project/kymora/)
 [![Downloads](https://img.shields.io/pypi/dm/kymora)](https://pypi.org/project/kymora/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kymora-org/Kymora/blob/main/examples/notebooks/00_quickstart.ipynb)
 [![CI](https://github.com/Kymora-org/Kymora/actions/workflows/ci.yml/badge.svg)](https://github.com/Kymora-org/Kymora/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-mkdocs-blue)](https://kymora-org.github.io/Kymora/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25503128.svg)](https://doi.org/10.5281/zenodo.25503128)
