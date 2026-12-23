@@ -6,6 +6,18 @@ All examples use **real-world empirical datasets** (cardiology ECG, video motion
 
 ---
 
+## Interactive Notebooks (Google Colab)
+
+Run Kymora in your browser with zero local setup:
+
+| Notebook | Focus | Launch |
+| :--- | :--- | :--- |
+| [`00_quickstart.ipynb`](notebooks/00_quickstart.ipynb) | **Quickstart, Scikit-Learn & Streaming** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kymora-org/Kymora/blob/main/examples/notebooks/00_quickstart.ipynb) |
+| [`01_tsfel_to_kymora_quickstart_and_benchmark.ipynb`](notebooks/01_tsfel_to_kymora_quickstart_and_benchmark.ipynb) | **TSFEL Drop-In Migration & ECG Benchmark** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kymora-org/Kymora/blob/main/examples/notebooks/01_tsfel_to_kymora_quickstart_and_benchmark.ipynb) |
+| [`02_tsfresh_to_kymora_in_5_minutes.ipynb`](notebooks/02_tsfresh_to_kymora_in_5_minutes.ipynb) | **tsfresh Migration & FDR Feature Selection** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kymora-org/Kymora/blob/main/examples/notebooks/02_tsfresh_to_kymora_in_5_minutes.ipynb) |
+
+---
+
 ## Example Catalog
 
 | Script | Title | Description | Key Modules |
