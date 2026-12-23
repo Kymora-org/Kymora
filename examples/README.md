@@ -26,6 +26,7 @@ Run Kymora in your browser with zero local setup:
 | [`02_tsfel_drop_in_migration.py`](02_tsfel_drop_in_migration.py) | **100% TSFEL Drop-In Migration** | Migrate existing TSFEL pipelines with a single import change (`from kymora.compat import tsfel`). | `kymora.compat.tsfel`, `get_features_by_domain` |
 | [`03_audio_and_wavelet_analysis.py`](03_audio_and_wavelet_analysis.py) | **Cepstral (MFCC/LPCC) & Wavelet (CWT)** | Extract acoustic mel filterbank cepstral coefficients, LPCC autoregressive coefficients, and dyadic Ricker CWT wavelets. | `mfcc_*`, `lpcc_*`, `wavelet_*` |
 | [`04_real_world_classification.py`](04_real_world_classification.py) | **End-to-End ML Pipeline** | Load canonical UCR datasets (`GunPoint`), extract features at SIMD speeds, prune collinear features, and train a Random Forest classifier. | `kymora.datasets.load_dataset`, `kymora.utils.correlated_features`, `scikit-learn` |
+| [`sktime_adapter.py`](sktime_adapter.py) | **sktime Panel Transformer** | Thin `BaseTransformer` wrapper (`KymoraFeatures`) for `sktime` univariate and multivariate panel pipelines without adding a hard dependency. | `sktime`, `kymora.extract_features` |
 
 ---
 

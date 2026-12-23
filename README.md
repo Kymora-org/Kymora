@@ -85,10 +85,11 @@ print(features.shape, km.feature_names()[:5])
 
 Choose a profile: `"minimal"` (10), `"core33"` (33, default), `"extended"` (143), or `"full"` (543).
 
-### Pandas DataFrame & ragged sequences
+### Pandas, Polars & ragged sequences
 
 ```python
-df = km.extract_features_df(X)             # labeled DataFrame
+df = km.extract_features_df(X)             # labeled pandas DataFrame
+df_pl = km.extract_features_polars(X)      # labeled Polars DataFrame
 
 # Variable-length series supported directly
 ragged = [np.random.randn(300), np.random.randn(500), np.random.randn(120)]
@@ -107,7 +108,7 @@ for sample in signal[:500]:
 row = stream.compute()
 ```
 
-### Scikit-Learn & TSFEL drop-in
+### Scikit-Learn, sktime & TSFEL drop-in
 
 ```python
 from sklearn.pipeline import Pipeline
@@ -116,13 +117,13 @@ from sklearn.linear_model import LogisticRegression
 from kymora.sklearn import KymoraTransformer
 
 pipe = Pipeline([
-    ("features", KymoraTransformer()),
+    ("features", KymoraTransformer()),     # supports .set_output(transform="polars" | "pandas")
     ("scale", StandardScaler()),
     ("clf", LogisticRegression()),
 ])
 ```
 
-Migrating from TSFEL? Use `from kymora.compat import tsfel` or `kymora.domains` — see [docs/migrating.md](docs/migrating.md).
+Using `sktime`? See the thin panel transformer in [examples/sktime_adapter.py](examples/sktime_adapter.py). Migrating from TSFEL? Use `from kymora.compat import tsfel` or `kymora.domains` — see [docs/migrating.md](docs/migrating.md).
 
 ---
 
