@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797935465234,
+  "lastUpdate": 1798021756317,
   "repoUrl": "https://github.com/Kymora-org/Kymora",
   "entries": {
     "Kymora Core33 1kx500 Benchmark": [
@@ -1494,6 +1494,35 @@ window.BENCHMARK_DATA = {
             "range": "0.33",
             "unit": "ms",
             "extra": "runs=30, cv=0.100"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aamod",
+            "username": "Aamodx6",
+            "email": "119789532+Aamodx6@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "7642119ba98c6cc7b0288ec38011d9975f237e54",
+          "message": "docs: add Zenodo DOI badge and citation details (#60)",
+          "timestamp": "2026-12-21T20:14:07Z",
+          "url": "https://github.com/Kymora-org/Kymora/commit/7642119ba98c6cc7b0288ec38011d9975f237e54"
+        },
+        "date": 1798021755548,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "core33_1000x500",
+            "value": 5.9744,
+            "range": "0.0355",
+            "unit": "ms",
+            "extra": "runs=30, cv=0.036"
           }
         ]
       }
