@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798715870171,
+  "lastUpdate": 1798802936906,
   "repoUrl": "https://github.com/Kymora-org/Kymora",
   "entries": {
     "Kymora Core33 1kx500 Benchmark": [
@@ -1755,6 +1755,35 @@ window.BENCHMARK_DATA = {
             "range": "0.0666",
             "unit": "ms",
             "extra": "runs=30, cv=0.020"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aamod",
+            "username": "Aamodx6",
+            "email": "119789532+Aamodx6@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "1c639fe9c075024d2665d5bf38f3eb8ffc2ee60e",
+          "message": "Merge pull request #61 from Kymora-org/docs/colab-badges\n\ndocs: add Open in Colab badges and notebook install cell",
+          "timestamp": "2026-12-23T22:52:43Z",
+          "url": "https://github.com/Kymora-org/Kymora/commit/1c639fe9c075024d2665d5bf38f3eb8ffc2ee60e"
+        },
+        "date": 1798802935823,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "core33_1000x500",
+            "value": 4.991,
+            "range": "0.0631",
+            "unit": "ms",
+            "extra": "runs=30, cv=0.019"
           }
         ]
       }
